@@ -1,0 +1,10 @@
+[Baseline Results]
+Original saved model: 42/42 (100.00%)
+Rerun best: 100.00% (epoch 27)
+Rerun final: 88.10%
+Epochs 21-30: mean 89.76%, SD 7.53 pp
+Validation counts: correct / total (original best | rerun final)
+Attack: 6/6 | 6/6
+Defense: 14/14 | 14/14
+Dodge: 16/16 | 16/16
+Move: 6/6 | 1/6

@@ -1,0 +1,38 @@
+Experiment 2: 20261219_231459_787658
+Class order: Attack, Defense, Dodge, Move
+[Test videos]
+Baseline: 14/22 (63.64%)
+  Attack recall: 3/6 (50.00%)
+    Attack -> Defense: 3
+  Defense recall: 8/8 (100.00%)
+  Dodge recall: 3/4 (75.00%)
+    Dodge -> Defense: 1
+  Move recall: 0/4 (0.00%)
+    Move -> Dodge: 4
+MoveX_2.0: 17/22 (77.27%)
+  Attack recall: 2/6 (33.33%)
+    Attack -> Defense: 4
+  Defense recall: 8/8 (100.00%)
+  Dodge recall: 3/4 (75.00%)
+    Dodge -> Defense: 1
+  Move recall: 4/4 (100.00%)
+[Test sequences]
+Baseline: 106/174 (60.92%)
+  Attack recall: 19/37 (51.35%)
+    Attack -> Defense: 18
+  Defense recall: 55/70 (78.57%)
+    Defense -> Dodge: 9
+    Defense -> Move: 6
+  Dodge recall: 29/39 (74.36%)
+    Dodge -> Defense: 10
+  Move recall: 3/28 (10.71%)
+    Move -> Dodge: 25
+MoveX_2.0: 125/174 (71.84%)
+  Attack recall: 15/37 (40.54%)
+    Attack -> Defense: 22
+  Defense recall: 59/70 (84.29%)
+    Defense -> Dodge: 11
+  Dodge recall: 30/39 (76.92%)
+    Dodge -> Defense: 9
+  Move recall: 21/28 (75.00%)
+    Move -> Dodge: 7

@@ -1,0 +1,7 @@
+[Experiment 1] Validation sequences | epochs 21-30 | seed 42
+Baseline | Best 100.00% (epoch 27) | Final 88.10%
+Mean 89.76% | SD 7.53 pp | Mean Move recall 53.33%
+Move to Dodge per epoch: mean 1.20 | final 5/6
+MoveX | Best 100.00% (epoch 19) | Final 100.00%
+Mean 99.76% | SD 0.71 pp | Mean Move recall 98.33%
+Move to Dodge per epoch: mean 0.10 | final 0/6

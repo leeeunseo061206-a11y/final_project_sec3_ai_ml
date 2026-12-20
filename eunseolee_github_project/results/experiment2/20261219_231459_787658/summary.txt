@@ -1,0 +1,7 @@
+[Experiment 2] Validation | Seed 42 | Device cpu
+Scale   Best (epoch)     Final    Mean acc      SD     Move recall    Move->Dodge
+  0.0  100.00% (27)    88.10%     89.76%   7.53 pp     53.33%        1.20
+  1.0  100.00% (25)   100.00%     97.86%   1.67 pp     88.33%        0.00
+  2.0  100.00% (19)   100.00%     99.76%   0.71 pp     98.33%        0.10
+  3.0  100.00% (19)   100.00%     99.29%   1.09 pp     95.00%        0.30
+Mean acc, SD, Move recall and Move->Dodge (count/epoch): epochs 21-30
