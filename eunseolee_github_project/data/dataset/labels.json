@@ -1,0 +1,6 @@
+{
+  "Attack": 0,
+  "Defense": 1,
+  "Dodge": 2,
+  "Move": 3
+}
